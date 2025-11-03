@@ -1,0 +1,5 @@
+/* src/App.css */
+body { font-family: Arial, sans-serif; }
+input, textarea, select { padding: 8px; margin: 6px 0; }
+button { padding: 8px 12px; margin-top: 8px; cursor: pointer; }
+.movie-card h3 { margin: 8px 0; }
